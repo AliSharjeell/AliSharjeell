@@ -10,15 +10,15 @@ AI Engineer <br>
 -  **[Intra-operative Tumour Localisation](https://arxiv.org/pdf/2610.31253)** - Weakly supervised 3D deep learning & RL for HCC detection in CT via pre-op MRI (w/ Dr. Shaheer U. Saeed, QMUL)
 
 ### Projects
--  **[PockoBots.com](https://pockobots.com)** - Personal AI bots that live and work on your Android phone locally
+-  **[PockoBots.com](https://www.pockobots.com)** - Personal AI bots that live and work on your Android phone locally
 -  **[BUA Bots](https://github.com/AliSharjeell/BUABots)** - autonomous bots, which each have their own isolated lightweight linux computer
--  **[OpenBUA.com](https://openbua.com)** - Open-source autonomous AI browser agent Chrome extension running locally in your authenticated browser
+-  **[OpenBUA.com](https://www.openbua.com)** - Open-source autonomous AI browser agent Chrome extension running locally in your authenticated browser
 -  **[Termote](https://github.com/AliSharjeell/Termote)** - Rust based multi-pane ADE with instant QR mobile remote control
--  **[Kespora.co](https://kespora.co)** - Visual IDE for language models training
+-  **[Kespora.co](https://www.kespora.co)** - Visual IDE for language models training
 -  **[RedBus Karachi](https://redbus.shop)** - Smart transit router for Karachi's Red Bus & EV network (1K+ users in 48h)
 -  **[UniversalResume](https://github.com/AliSharjeell/UniversalResume)** - One terminal to browse, switch, and resume sessions across any AI coding agent
 -  **[CalRunner.app](https://calrunner.app)** - Subway Surfers, But You Control It With Your Body
--  **[Petedoro.com](https://petedoro.com)** - Instant Ctrl+Space desktop Pomodoro with lo-fi beats, visual loops, and a pixel pet
+-  **[Petedoro.com](https://www.petedoro.com)** - Instant Ctrl+Space desktop Pomodoro with lo-fi beats, visual loops, and a pixel pet
 -  **[Pushup League](https://lnkd.in/p/d52NhQM6)** - Zero-download AI pushup tracker with real-time pose tracking & global E-to-S ranks
 -  **[agent-gui-terminal](https://github.com/AliSharjeell/agent-gui-terminal)** - terminal based agents on VPS gets a GUI to work on
 -  **[FAST FYP Partner Finder](https://lnkd.in/p/dj4XqQe8)** - Matches FAST students with FYP teammates by tech stack, domain, and interests
