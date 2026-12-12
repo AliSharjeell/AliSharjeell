@@ -24,7 +24,7 @@ AI Engineer <br>
 -  **[FAST FYP Partner Finder](https://lnkd.in/p/dj4XqQe8)** - Matches FAST students with FYP teammates by tech stack, domain, and interests
 
 ### Awards
--  **Coder's Cup 2026 Hackathon** - 1st Place at FAST NUCES
+-  **[Coder's Cup 2026 Hackathon](https://lnkd.in/p/dMwMysSt)** - 1st Place at FAST NUCES
 -  **[Google AI Seekho Hackathon 2026](https://lnkd.in/p/dJg7yH-B)** - 1st Place (50K PKR prize) out of 1,200+ applicants at GDG Kolachi / NASTP
 -  **[Skyber Hackathon 2026](https://lnkd.in/p/drrHcpAb)** - 1st Place at SSUET for a 3D flight-simulator autonomous landing system
 -  **[DevDay'26 Hackathon](https://lnkd.in/p/dHPzQeQu)** - 1st Place at FAST NUCES
