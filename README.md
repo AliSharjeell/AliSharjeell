@@ -10,6 +10,7 @@ AI Engineer <br>
 -  **[Intra-operative Tumour Localisation](https://arxiv.org/pdf/2610.31253)** - Weakly supervised 3D deep learning & RL for HCC detection in CT via pre-op MRI (w/ Dr. Shaheer U. Saeed, QMUL)
 
 ### Projects
+-  **[Silent Whisper](https://github.com/AliSharjeell/SilentWhisper)** - Speak Silently And Get Text Generated
 -  **[PockoBots.com](https://www.pockobots.com)** - Personal AI bots that live and work on your Android phone locally
 -  **[BUA Bots](https://github.com/AliSharjeell/BUABots)** - autonomous bots, which each have their own isolated lightweight linux computer
 -  **[OpenBUA.com](https://www.openbua.com)** - Open-source autonomous AI browser agent Chrome extension running locally in your authenticated browser
