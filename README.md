@@ -10,12 +10,12 @@ AI Engineer <br>
 -  **[Intra-operative Tumour Localisation](https://arxiv.org/pdf/2610.31253)** - Weakly supervised 3D deep learning & RL for HCC detection in CT via pre-op MRI (w/ Dr. Shaheer U. Saeed, QMUL)
 
 ### Projects
--  **[Silent Whisper](https://github.com/AliSharjeell/SilentWhisper)** - Speak Silently And Get Text Generated
+-  **[Silent Whisper](https://www.kespora.co)** - Speak Silently And Get Text Generated (Silent STT Model) by Kespora
 -  **[PockoBots.com](https://www.pockobots.com)** - Personal AI bots that live and work on your Android phone locally
 -  **[BUA Bots](https://github.com/AliSharjeell/BUABots)** - autonomous bots, which each have their own isolated lightweight linux computer
 -  **[OpenBUA.com](https://www.openbua.com)** - Open-source autonomous AI browser agent Chrome extension running locally in your authenticated browser
 -  **[Termote](https://github.com/AliSharjeell/Termote)** - Rust based multi-pane ADE with instant QR mobile remote control
--  **[Kespora.co](https://www.kespora.co)** - Visual IDE for language models training
+-  **[Kespora.co](https://www.kespora.co/studio)** - Visual IDE for language models training
 -  **[RedBus Karachi](https://redbus.shop)** - Smart transit router for Karachi's Red Bus & EV network (1K+ users in 48h)
 -  **[UniversalResume](https://github.com/AliSharjeell/UniversalResume)** - One terminal to browse, switch, and resume sessions across any AI coding agent
 -  **[CalRunner.app](https://calrunner.app)** - Subway Surfers, But You Control It With Your Body
