@@ -10,7 +10,7 @@ AI Engineer <br>
 -  **[Intra-operative Tumour Localisation](https://arxiv.org/pdf/2610.31253)** - Weakly supervised 3D deep learning & RL for HCC detection in CT via pre-op MRI (w/ Dr. Shaheer U. Saeed, QMUL)
 
 ### Projects
--  **[BUA Dive](https://github.com/AliSharjeell/BUADive)** - Ultra Fast Windows Computer Use Agent Built in RUST. Speak while it works
+-  **[BUA Dive](https://github.com/AliSharjeell/BUADive)** - Ultra Fast Computer Use Agent Built in Rust. Speak while it works
 -  **[Silent Whisper](https://www.kespora.co)** - Dictate Without Speaking (Silent STT Model) by Kespora
 -  **[PockoBots.com](https://www.pockobots.com)** - Personal AI bots that live and work on your Android phone locally
 -  **[BUA Bots](https://github.com/AliSharjeell/BUABots)** - autonomous bots, which each have their own isolated lightweight linux computer
